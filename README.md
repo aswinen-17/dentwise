@@ -19,33 +19,9 @@ Highlights:
 - 🎨 Styling with Tailwind CSS + Shadcn
 - ⚡ Data Fetching with TanStack Query
 - 🤖 CodeRabbit for PR Optimizations
-- 🧑‍💻 Git & GitHub Workflow (branches, PRs, merges)
-- 🚀 Deployment on Sevalla (free-tier friendly)
-
 ---
 
-## 🧪 .env Setup
+## 🚀 Live App
 
-```bash
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
-CLERK_SECRET_KEY=your_clerk_secret_key
+👉 [https://dentwise-sigma.vercel.app/dashboard](https://dentwise-sigma.vercel.app/dashboard)
 
-DATABASE_URL=your_postgres_database_url
-
-NEXT_PUBLIC_VAPI_ASSISTANT_ID=your_vapi_assistant_id
-NEXT_PUBLIC_VAPI_API_KEY=your_vapi_api_key
-
-ADMIN_EMAIL=your_admin_email
-
-RESEND_API_KEY=your_resend_api_key
-
-NEXT_PUBLIC_APP_URL=your_app_url
-
-```
-
-## Run the app
-
-```bash
-1- npm install
-2- npm run dev
-```
